@@ -1,0 +1,2 @@
+# SingleWave-Updates
+auto-update
